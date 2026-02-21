@@ -1,0 +1,11 @@
+{
+	"modid": "paymaster",
+	"name": "Paymaster",
+	"description": "Adds custom NPC traders with unique dialogue.",
+	"authors": ["Vykax"],
+	"version": "0.1.0",
+	"type": "code",
+	"dependencies": {
+		"game": "1.21.6"
+	}
+}
